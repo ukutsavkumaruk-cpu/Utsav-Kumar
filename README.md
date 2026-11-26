@@ -18,6 +18,11 @@ and user-friendly web applications.
 - Cursor
 - Bootstrap
 - Git & GitHub
+- Node Js
+- Express js
+- REST API's
+- MongoDB
+- Backend Development
 
 ## 🚀 Projects
 
@@ -46,10 +51,7 @@ A browser-based memory game built using HTML, CSS and JavaScript.
 A calculator application built using HTML, CSS and JavaScript.
 
 ## 📚 Currently Learning
-
-- Node.js
-- Express.js
-- MongoDB
+- Machine Learning
 - Backend Development
 
 ## 🎯 Looking For
