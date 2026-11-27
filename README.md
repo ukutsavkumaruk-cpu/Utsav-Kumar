@@ -23,6 +23,7 @@ and user-friendly web applications.
 - REST API's
 - MongoDB
 - Backend Development
+- Codex
 
 ## 🚀 Projects
 
