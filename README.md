@@ -1,7 +1,7 @@
 
 # Hi, I'm Utsav 👋
 
-Frontend Developer | React.js | Building responsive web applications 😊 :::
+Frontend Developer | React.js | MERN Stack | Building responsive web applications 😊 :::
 
 I'm a B.Tech CSE student passionate about building responsive
 and user-friendly web applications.
